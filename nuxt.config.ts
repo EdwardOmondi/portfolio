@@ -33,7 +33,7 @@ export default defineNuxtConfig({
     url: 'https://edwardomondi.github.io',
     name: 'Edward Omondi - Software Engineer',
     description:
-      'Portfolio of Edward Omondi, a full-stack Software Engineer based in Nairobi, Kenya, specialising in Java/Spring and modern web frameworks like Angular and Nuxt.',
+      'Portfolio of Edward Omondi, a full-stack software engineer in Nairobi, Kenya, building production platforms with Nuxt, Spring Boot, Jakarta EE, Keycloak and Kotlin.',
     defaultLocale: 'en'
   },
 

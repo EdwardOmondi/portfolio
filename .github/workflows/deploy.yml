@@ -1,10 +1,8 @@
 # https://github.com/actions/deploy-pages#usage
 name: Deploy to GitHub Pages
+# Manual only: the live site is published to EdwardOmondi.github.io by ./deploy.sh.
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
 jobs:
   build:
     runs-on: ubuntu-latest

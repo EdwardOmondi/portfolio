@@ -1,23 +1,29 @@
 title: About Me
-description: Learn more about my journey as a Nairobi-based Software Engineer specialising in Java/Spring, Angular, Nuxt, and full-stack application development.
-content: |
-  Hi, I'm **Edward Omondi**, a Software Engineer based in **Nairobi, Kenya**, with over 5 years of experience designing, building, and deploying full-stack web and mobile applications. My work spans SaaS platforms, IoT systems, and mobile apps — always with a focus on clean architecture and real-world performance.
+description: Edward Omondi is a Nairobi-based full-stack software engineer who builds government, fintech, loyalty and SaaS platforms with Nuxt, Spring Boot, Jakacontent: |
+  Hi, I'm **Edward Omondi**, a full-stack software engineer based in **Nairobi, Kenya**. For more than 5 years I've designed, built and run production web and mobile platforms, and I care most about systems that keep working after launch day.
 
-  My foundation is a **BSc in Mechatronics Engineering from JKUAT**, which gives me an unusual ability to bridge hardware and software — from writing firmware for microcontrollers to building enterprise Spring Boot APIs. After graduating, I've channelled that systems-thinking mindset into full-stack software engineering.
+  My foundation is a **BSc in Mechatronics Engineering from JKUAT**. That training taught me to think about whole systems, and it's why I'm as comfortable wiring a Raspberry Pi to a solenoid lock as I am designing a Keycloak realm.
 
-  ### My Tech Stack
+  ### What I work on
 
-  On the backend, I work primarily in **Java** — with Spring Boot, Spring MVC, Jakarta EE, and FastAPI — backed by **PostgreSQL**/MySQL for data persistence, **Keycloak** for OAuth 2.0 authentication, and **Apache Artemis** message queues for event-driven, asynchronous processing. On the frontend, I build with **Angular** and **Nuxt (Vue)**, and ship native mobile apps with **Flutter**, Kotlin (Jetpack Compose), and Swift (SwiftUI). I deploy and maintain applications on bare metal and virtual Linux servers — across AWS, DigitalOcean, Docker, and Kubernetes — with automated CI/CD pipelines.
+  At **Technovation Ventures** I build the web and mobile layers of national and enterprise platforms. These include a non-tariff-barrier reporting and case-management system for South Africa's Department of Trade, Industry and Competition, a loyalty and e-purse platform for Sarit Centre, a licensing portal for the Zanzibar Food & Drug Authority, and a carrier-grade bulk SMS platform.
 
-  ### What I've Built
+  I also build my own products. I co-founded **[Cardly](https://cardly.gift)**, a gift card and loyalty platform, and **[Aims](https://aims.homes)**, which manages smart-lock access for rental units. I built **[Kwaru](https://kwaru.finsoma.com)**, a stock and POS system for hardware yards, and **[Ahadi](https://ahadi.finsoma.com)**, a pledge and fundraising platform. All four run on infrastructure I manage.
 
-  I co-founded and built **[Cardly](https://cardly.gift)** — a full-scale Vue/Spring Boot gift card and loyalty platform — and **[Aims](https://aims.homes/demo)** — an Angular/Spring Boot application connected to a Raspberry Pi that controls smart locks for short-term rental units. I've also delivered projects like **[Herdwise](https://herdwiseapp.web.app)** (livestock data collection), a bulk SMS platform for clients in Mexico, an RFID-based points scanning system for an entertainment venue, and a Nuxt/Spring Boot campaign management and donation tracking platform.
+  ### My stack
 
-  ### Beyond the Code
+  - **Backend:** Java with Spring Boot and Jakarta EE (WildFly), PostgreSQL, ActiveMQ Artemis
+  - **Frontend:** Nuxt (Vue) and Angular, with Tailwind and Nuxt UI
+  - **Mobile:** Kotlin with Jetpack Compose
+  - **Identity & payments:** Keycloak / OAuth 2.0, M-Pesa Daraja, Paystack, Stripe
+  - **Ops:** Linux, DigitalOcean, Apache, systemd, Docker, CI/CD
 
-  Outside of work, I'm a car enthusiast, board game fan, and music lover. I completed my **Certified Ethical Hacking (CEH)** certification in late 2024, alongside an Introduction to Cyber Security certification with Cisco, which feed my interest in building secure, robust systems.
+  ### Beyond the code
 
-  Feel free to browse my [projects](/projects) or [get in touch](mailto:ewomondi@gmail.com) if you'd like to collaborate!
+  Outside of work I'm a car enthusiast, board game fan and music lover. I'm a **Certified Ethical Hacker (CEH)** and hold Cisco's Introduction to Cyber Security certificate, which shapes how I think about building secure systems.
+
+  Browse my [projects](/projects), or [get in touch](mailto:ewomondi@gmail.com) if you'd like to work together.
+f you'd like to collaborate!
 images:
   - src: /images/edward-profile.png
     alt: Edward Omondi - Profile Photo

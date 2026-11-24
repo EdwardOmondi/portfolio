@@ -26,7 +26,10 @@ const createAuthorSchema = () => z.object({
   username: z.string().optional(),
   twitter: z.string().optional(),
   to: z.string().optional(),
-  avatar: createImageSchema().optional()
+  avatar: z.object({
+    src: z.string().editor({ input: 'media' }).optional(),
+    alt: z.string()
+  }).optional()
 })
 
 const createTestimonialSchema = () => z.object({
@@ -41,8 +44,7 @@ export default defineContentConfig({
       source: 'index.yml',
       schema: z.object({
         hero: z.object({
-          links: z.array(createButtonSchema()),
-          images: z.array(createImageSchema())
+          links: z.array(createButtonSchema())
         }),
         about: createBaseSchema(),
         experience: createBaseSchema().extend({
@@ -74,8 +76,8 @@ export default defineContentConfig({
       })
     }),
     projects: defineCollection({
-      type: 'data',
-      source: 'projects/*.yml',
+      type: 'page',
+      source: 'projects/*.md',
       schema: z.object({
         title: z.string().nonempty(),
         description: z.string().nonempty(),
@@ -84,13 +86,16 @@ export default defineContentConfig({
         client: z.string().optional(),
         role: z.string().optional(),
         status: z.enum(['live', 'in-progress']).optional(),
+        featured: z.boolean().optional(),
+        gallery: z.array(createImageSchema()).optional(),
         tags: z.array(z.string()),
         date: z.date()
       })
     }),
     blog: defineCollection({
       type: 'page',
-      source: 'blog/*.md',
+      // Drafts live in content/blog/drafts/ and are only included in dev builds.
+      source: process.env.NODE_ENV === 'production' ? 'blog/*.md' : 'blog/**/*.md',
       schema: z.object({
         minRead: z.number(),
         date: z.date(),

@@ -2,7 +2,7 @@
 title: Angular State Management Without the Bloat
 description: How I manage state in Angular applications without heavy libraries — using signals, services, and smart component design to keep things simple, fast, and maintainable.
 date: 2026-01-15
-image: https://images.pexels.com/photos/11035543/pexels-photo-11035543.jpeg
+image: /images/blog/angular-state-management-without-bloat.jpg
 minRead: 5
 author:
   name: Edward Omondi

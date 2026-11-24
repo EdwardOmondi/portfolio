@@ -79,8 +79,7 @@ useSeoMeta({
           <UPageCard
             :title="project.title"
             :description="project.description"
-            :to="project.url"
-            :target="project.url ? '_blank' : undefined"
+            :to="project.path"
             variant="ghost"
             :orientation="project.image ? 'horizontal' : 'vertical'"
             :reverse="index % 2 === 1"
@@ -88,7 +87,7 @@ useSeoMeta({
             :ui="{
               wrapper: 'max-sm:order-last'
             }"
-            :spotlight="!!project.url"
+            spotlight
             icon="i-lucide-app-window"
           >
             <template #leading>
@@ -132,18 +131,13 @@ useSeoMeta({
                     size="sm"
                   />
                 </div>
-                <ULink
-                  v-if="project.url"
-                  :to="project.url"
-                  target="_blank"
-                  class="text-sm text-primary flex items-center"
-                >
-                  View Project
+                <span class="text-sm text-primary flex items-center">
+                  Read case study
                   <UIcon
                     name="i-lucide-arrow-right"
                     class="size-4 text-primary transition-all opacity-0 group-hover:translate-x-1 group-hover:opacity-100"
                   />
-                </ULink>
+                </span>
               </div>
             </template>
             <img

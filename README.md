@@ -1,7 +1,7 @@
 # Edward Omondi — Portfolio
 
 [![Nuxt UI](https://img.shields.io/badge/Made%20with-Nuxt%20UI-00DC82?logo=nuxt&labelColor=020420)](https://ui.nuxt.com)
-[![Deploy to GitHub Pages](https://github.com/EdwardOmondi/portfolio/actions/workflows/deploy.yml/badge.svg)](https://github.com/EdwardOmondi/portfolio/actions/workflows/deploy.yml)
+[![CI](https://github.com/EdwardOmondi/portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/EdwardOmondi/portfolio/actions/workflows/ci.yml)
 
 Personal portfolio and blog of Edward Omondi, a full-stack Software Engineer based in Nairobi, Kenya. Built with [Nuxt 4](https://nuxt.com) and [Nuxt UI](https://ui.nuxt.com), content-driven via [Nuxt Content](https://content.nuxt.com), and deployed as a static site to GitHub Pages.
 
@@ -9,7 +9,7 @@ Personal portfolio and blog of Edward Omondi, a full-stack Software Engineer bas
 
 ## Features
 
-- Home, About, Projects, Blog, Certifications, and CV pages, all sourced from YAML/Markdown in `content/`
+- Home, About, Projects (with per-project case studies), Blog, Certifications, and CV pages, all sourced from YAML/Markdown in `content/`
 - Light/dark mode throughout, built on Nuxt UI's theme-aware color tokens
 - Full-text `⌘K` content search across blog posts
 - SEO: auto-generated `sitemap.xml` and `robots.txt`, per-page canonical URLs and Open Graph images, a site-wide JSON-LD `Person` schema, and an `llms.txt` summary for AI crawlers
@@ -53,7 +53,7 @@ content/
 ├── index.yml           # Home page (hero, about, experience, testimonials, FAQ)
 ├── about.yml            # About page
 ├── projects.yml         # Projects page hero/meta
-├── projects/*.yml        # Individual project entries
+├── projects/*.md         # Project case studies (frontmatter + Markdown body)
 ├── blog.yml              # Blog index hero/meta
 ├── blog/*.md              # Blog posts
 └── certification.yml     # Certifications & courses
@@ -63,7 +63,7 @@ Site-wide settings (profile picture, contact links, availability, footer) are in
 
 ## Deployment
 
-The site deploys to [`EdwardOmondi.github.io`](https://github.com/EdwardOmondi/EdwardOmondi.github.io) via [`./deploy.sh`](./deploy.sh), which builds the site and pushes `.output/public` to that repo's `main` branch. A GitHub Actions workflow (`.github/workflows/deploy.yml`) is also available to deploy directly from this repo's `main` branch to GitHub Pages.
+The site deploys to [`EdwardOmondi.github.io`](https://github.com/EdwardOmondi/EdwardOmondi.github.io) via [`./deploy.sh`](./deploy.sh), which builds the site and pushes `.output/public` to that repo's `main` branch. `.github/workflows/deploy.yml` can deploy to this repo's own GitHub Pages instead, but only runs when triggered manually (`workflow_dispatch`) so it never competes with `deploy.sh`.
 
 ## License
 

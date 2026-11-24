@@ -2,7 +2,7 @@
 title: Building Production-Ready REST APIs with Spring Boot
 description: A practical guide to designing and implementing scalable REST APIs using Spring Boot — covering layered architecture, validation, exception handling, and security patterns I use in production.
 date: 2026-02-10
-image: https://kambei.dev/assets/img/posts/spring_logos.png
+image: /images/blog/building-rest-apis-spring-boot.jpg
 minRead: 7
 author:
   name: Edward Omondi

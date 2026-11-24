@@ -1,9 +1,0 @@
-title: Salon Booking & POS
-description: >-
-  Booking and point-of-sale SaaS for children's hair salons with a parent booking portal. Bookings are held
-  while a deposit is paid, stylist rows are locked to prevent double-booking, and deposit rules handle
-  refunds and forfeits for late cancellations and no-shows. Paystack webhooks are HMAC-verified and
-  idempotent, and provider secrets are encrypted at rest.
-status: in-progress
-tags: ["Spring Boot", "PostgreSQL", "Keycloak", "Artemis", "Paystack", "Nuxt"]
-date: "2026-10-01"

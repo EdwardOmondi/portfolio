@@ -2,7 +2,7 @@
 title: Securing Web Apps with Keycloak and OAuth 2.0
 description: A practical walkthrough of integrating Keycloak as an OAuth 2.0/OpenID Connect provider with Spring Boot backends and Angular frontends — based on real production experience across multiple applications.
 date: 2025-11-20
-image: https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1
+image: /images/blog/securing-web-apps-with-keycloak.jpg
 minRead: 8
 author:
   name: Edward Omondi

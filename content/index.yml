@@ -1,37 +1,18 @@
 seo:
   title: "Edward Omondi - Software Engineer"
-  description: "Welcome to my portfolio! I'm Edward Omondi, a full-stack Software Engineer based in Nairobi, Kenya, specialising in Java/Spring and modern web frameworks like Angular and Nuxt."
-title: "Hey, I'm Edward Omondi Software Engineer"
-description: "I build scalable full-stack applications where clean architecture meets user-centric design. Based in Nairobi, delivering production-grade solutions from IoT controllers to SaaS platforms."
+  description: "Edward Omondi is a full-stack software engineer in Nairobi, Kenya, building production platforms with Nuxt, Spring Boot, Jakarta EE, Keycloak and Kotlin, from government case-management systems to fintech, loyalty and SMS platforms."
+title: "Hey, I'm Edward Omondi, Software Engineer"
+description: "I design, build and ship production platforms end to end: government case-management systems, mall loyalty programmes, carrier-grade SMS, lending and POS systems, and my own SaaS products. Based in Nairobi."
 hero:
   links:
     - label: "View my GitHub"
       to: https://github.com/EdwardOmondi
       color: "neutral"
       target: "_blank"
-  images:
-    - src: /hero/random-1.avif
-      alt: Random Image 1
-    - src: /hero/random-2.avif
-      alt: Random Image 2
-    - src: /hero/random-3.avif
-      alt: Random Image 3
-    - src: /hero/random-4.avif
-      alt: Random Image 4
-    - src: /hero/random-5.avif
-      alt: Random Image 5
-    - src: /hero/random-6.avif
-      alt: Random Image 6
-    - src: /hero/random-7.avif
-      alt: Random Image 7
-    - src: /hero/random-8.avif
-      alt: Random Image 8
-    - src: /hero/random-9.avif
-      alt: Random Image 9
 about:
   title: "About Me"
   description: |
-    Full-Stack Software Engineer and Solutions Architect with 5+ years of experience designing, building, and maintaining production web and mobile applications across the Java/Spring, Vue/Nuxt, and Angular ecosystems. I've co-founded and architected two live SaaS platforms, integrating secure OAuth 2.0/Keycloak authentication and event-driven architectures with Apache Artemis. My Mechatronics Engineering background lets me own hardware-connected IoT systems end-to-end — from REST APIs to Raspberry Pi controllers.
+    Full-stack software engineer with 5+ years of shipping production systems. At Technovation Ventures I build the web and mobile layers of national and enterprise platforms, including a non-tariff-barrier reporting system for South Africa's trade department, a loyalty platform for one of Nairobi's major malls, and a carrier-grade SMS platform. Outside that, I co-founded and architected Cardly and Aims, and I build and run SaaS products such as Kwaru and Ahadi on my own infrastructure. I typically work across Nuxt, Spring Boot and Jakarta EE, Keycloak, PostgreSQL and Artemis, with M-Pesa, Paystack and Stripe payments, and Kotlin on Android. My Mechatronics Engineering background means I'm just as comfortable when the system ends at a Raspberry Pi and a solenoid lock.
 experience:
   title: Work Experience
   items:
@@ -62,52 +43,47 @@ testimonials:
       name: 'Kennedy, Aims'
       description: 'Smart Lock & Property Management Platform'
       avatar:
-        src: 'https://picsum.photos/seed/aims/40/40'
-        srcset: 'https://picsum.photos/seed/aims/80/80 2x'
+        alt: 'Kennedy'
   - quote: "Working with Edward on Cardly was a fantastic experience. He designed and built our entire Vue/Spring Boot stack from scratch, delivering a production-ready gift card platform that scales effortlessly. His technical breadth — from database design to OAuth integration — is remarkable."
     author:
       name: 'Fransisco, Cardly'
       description: 'Gift Card & Loyalty Platform'
       avatar:
-        src: 'https://picsum.photos/seed/cardly/40/40'
-        srcset: 'https://picsum.photos/seed/cardly/80/80 2x'
+        alt: 'Fransisco'
 blog:
   title: "Latest Articles"
   description: "Thoughts on software engineering, architecture, and building for the real world"
 faq:
   title: Frequently Asked Questions
-  description: Common questions about my senior technical leadership, system architecture, and full-stack engineering experience.
+  description: What I build, how I work, and how to work with me.
   categories:
-    - title: Skills & Architecture Expertise
+    - title: Skills & Architecture
       questions:
         - label: What technologies do you specialise in?
           content: |
-            My core specialty is architecting enterprise-grade applications using the Java/Spring ecosystem (Spring Boot, Jakarta EE, FastAPI) on the backend, paired with modern TypeScript frontends like Nuxt (Vue) or Angular, backed by PostgreSQL/MySQL relational databases and Apache Artemis message queues for event-driven processing. I also build high-performance mobile systems (Flutter, native Kotlin/Swift), maintain Python telemetry scripts for IoT deployments, and orchestrate CI/CD pipelines across AWS, DigitalOcean, Docker, and Kubernetes on bare-metal and virtual Linux environments.
+            On the backend I work in Java with Spring Boot and Jakarta EE (WildFly), on PostgreSQL, with ActiveMQ Artemis for event-driven work and Keycloak for identity. My frontends are built in Nuxt (Vue) and Angular, and I build native Android apps in Kotlin with Jetpack Compose. I've integrated M-Pesa Daraja, Paystack, Stripe, KCB and Twilio, and I deploy to Linux servers on DigitalOcean with Apache, systemd and CI/CD.
         - label: Do you design full system architectures?
           content: |
-            Yes. Beyond full-stack development, I function as a Solutions Architect. I design scalable multi-tenant ledger systems, secure identity and access control models using Keycloak and OAuth 2.0 protocols, robust API contracts, and high-availability database schemas optimized for low-latency transaction handling.
+            Yes. On my own products, Cardly, Kwaru and Ahadi, I own the whole architecture: modular Spring Boot backends, single-endpoint intent routing, Keycloak realms and roles generated from the API, idempotent payment webhooks, and multi-tenant data models. On client platforms I design the frontend architecture, for example one Nuxt codebase that serves four separately authenticated portals.
         - label: Have you worked with IoT or hardware integrations?
           content: |
-            Yes. Leveraging my BSc in Mechatronics Engineering, I specialize in bridging hardware-software gaps. My portfolio includes production-grade IoT systems, such as programming custom Python firmware on Raspberry Pi edge devices to drive real-time solenoid lock automation, and building complex RFID-based tracking networks integrated into cloud ecosystems.
+            Yes. My BSc is in Mechatronics Engineering. For Aims I built a Raspberry Pi controller in Python that drives solenoid smart locks for short-term rental units, connected to a Spring Boot API. I also built an RFID wearable-based points-tracking system for an entertainment venue.
     - title: Experience & Delivery
       questions:
-        - label: What scale of projects have you managed?
+        - label: What scale of projects have you worked on?
           content: |
-            I have architected, launched, and continuously upgraded full-scale B2B multi-tenant enterprise platforms, automated transactional bulk messaging networks spanning international markets, and secure property technology automation solutions. I have an established track record driving end-to-end products from initial concept prototyping straight to stable production environments.
-        - label: What does your technical delivery process look like?
+            They range from national government systems to solo SaaS products. They include a non-tariff-barrier reporting and case-management system for South Africa's trade department, a loyalty and e-purse platform for a major Nairobi mall, a regulatory licensing portal for a national food and drug authority, a carrier-grade SMS platform delivering across Kenya's three mobile networks, and several SaaS products I built and run myself.
+        - label: What does your delivery process look like?
           content: |
-            I treat operations and engineering holistically. My workflow covers technical requirements gathering, rigorous database and architectural modeling, secure-by-design authentication setups, continuous automated test pipelines via CI/CD pipelines, and high-availability deployments onto Linux infrastructures. I enforce strict clean architecture principles to ensure long-term code maintainability.
-        - label: Are you available for consulting or corporate contracts?
+            I write the spec and the key design decisions down before building. I then ship in small, deployable phases with lint, type checks and tests in CI, and deploy with scripts that roll back automatically if a health check fails. Identity, payments and audit logging are designed in from the start, not bolted on later.
+        - label: Are you available for consulting or contracts?
           content: |
-            Yes. I accept senior contract roles, technical consulting engagements, and end-to-end system delivery for clients globally, with active project footprints across Kenya and Mexico. Please reach out directly via email at ewomondi@gmail.com to discuss project scopes.
-    - title: Background & Professional Focus
+            Yes. I take on contract roles, technical consulting and end-to-end product builds, remotely or in Nairobi. Email me at ewomondi@gmail.com with a short description of the project.
+    - title: Background
       questions:
-        - label: How does your engineering background shape your software approach?
+        - label: How does your engineering background shape your work?
           content: |
-            I hold a BSc in Mechatronics Engineering from JKUAT (graduating with Upper Second Class Honours). This multidisciplinary training across electrical, mechanical, and software nodes enables me to analyze distributed systems holistically, troubleshoot hardware-to-cloud network heartbeats effectively, and design highly deterministic software architectures.
-        - label: What drives your work as an engineer?
+            I hold a BSc in Mechatronics Engineering from JKUAT (Second Class Honours, Upper Division). Training across electrical, mechanical and software systems taught me to think about the whole system. That habit carries over to software: I trace a problem from the user's screen down to the queue, the database or the device.
+        - label: Do you have training in security?
           content: |
-            I excel at translating complex business requirements into high-performance, resilient code bases. Shipping secure, highly available products—whether that is an enterprise gift card ledger or an automated remote access engine—that reliably solve tangible engineering and operational bottlenecks is what I enjoy most.
-        - label: Do you have specialized training in security or systems?
-          content: |
-            Yes. I maintain a deep focus on security hardening and systems administration. I hold a Certified Ethical Hacker (CEH) certification from the EC-Council, completed an Introduction to Cyber Security certification with Cisco, and continuously audit systems against modern authentication and vulnerability management standards.
+            Yes. I'm a Certified Ethical Hacker (CEH, EC-Council) and hold Cisco's Introduction to Cyber Security certificate. In practice, that shows up in Keycloak hardening, signed and IP-whitelisted APIs, HMAC-verified webhooks, and encrypting secrets at rest.

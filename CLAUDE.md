@@ -5,7 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Project
 
 Edward Omondi's personal portfolio: a Nuxt 4 + Nuxt UI 4 static site, forked from the
-`nuxt-ui-templates/portfolio` template (README.md is still the upstream template's).
+`nuxt-ui-templates/portfolio` template.
 It is prerendered and deployed to GitHub Pages.
 
 ## Commands
@@ -28,12 +28,12 @@ There is no test suite. CI (`.github/workflows/ci.yml`) runs lint + typecheck on
 
 Two independent paths exist:
 
-- `.github/workflows/deploy.yml` — builds and publishes to GitHub Pages on push to `main`.
+- `.github/workflows/deploy.yml` — builds and publishes to this repo's GitHub Pages; manual trigger only.
 - `./deploy.sh` — manual: builds, clones `EdwardOmondi.github.io`, replaces its contents with
   `.output/public`, commits and pushes to that repo's `main`. This is the path actually used.
 
 Note the branch layout: the default branch here is `master`, active development is on `v3`, and the
-Pages workflow only fires on `main`. `.env.example` documents `NUXT_PUBLIC_SITE_URL` (needed for OG
+Pages workflow is manual-only. `.env.example` documents `NUXT_PUBLIC_SITE_URL` (needed for OG
 image generation during `generate`) and `NUXT_APP_BASE_URL`.
 
 ## Architecture
@@ -48,7 +48,7 @@ Collections (`content.config.ts`):
 |---|---|---|
 | `index` | `content/index.yml` | `app/pages/index.vue` + `app/components/landing/*` |
 | `pages` | `content/projects.yml`, `content/blog.yml` | hero/meta for the projects & blog list pages |
-| `projects` | `content/projects/*.yml` (data) | `app/pages/projects.vue` |
+| `projects` | `content/projects/*.md` (page) | `app/pages/projects/index.vue`, `projects/[slug].vue`, `components/landing/Projects.vue` (`featured: true`) |
 | `blog` | `content/blog/*.md` (page) | `app/pages/blog/index.vue`, `blog/[...slug].vue` |
 | `certification` | `content/certification.yml` | `app/pages/certification.vue` |
 | `about` | `content/about.yml` | `app/pages/about.vue` |

@@ -2,7 +2,7 @@
 title: Building a Smart Lock Controller with Raspberry Pi and Spring Boot
 description: How I designed and implemented the IoT smart lock system behind Aims — a Raspberry Pi running Python, connected to a Spring Boot API, controlled via an Angular web app. Hardware meets software engineering.
 date: 2025-09-05
-image: https://images.pexels.com/photos/1714208/pexels-photo-1714208.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1
+image: /images/blog/raspberry-pi-smart-lock-iot.jpg
 minRead: 6
 author:
   name: Edward Omondi
