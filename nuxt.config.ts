@@ -16,12 +16,24 @@ export default defineNuxtConfig({
     enabled: true
   },
 
+  app: {
+    head: {
+      meta: [
+        {
+          name: 'google-site-verification',
+          content: 'HsjiFn3PW3VJEX7sUEAdc4uT5FKk8LThb1IidkjEfcs'
+        }
+      ]
+    }
+  },
+
   css: ['~/assets/css/main.css'],
 
   site: {
     url: 'https://edwardomondi.github.io',
     name: 'Edward Omondi - Software Engineer',
-    description: 'Portfolio of Edward Omondi, a full-stack Software Engineer based in Nairobi, Kenya, specialising in Java/Spring and modern web frameworks like Angular and Nuxt.',
+    description:
+      'Portfolio of Edward Omondi, a full-stack Software Engineer based in Nairobi, Kenya, specialising in Java/Spring and modern web frameworks like Angular and Nuxt.',
     defaultLocale: 'en'
   },
 
@@ -29,9 +41,7 @@ export default defineNuxtConfig({
 
   nitro: {
     prerender: {
-      routes: [
-        '/'
-      ],
+      routes: ['/'],
       crawlLinks: true
     }
   },

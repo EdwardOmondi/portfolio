@@ -16,6 +16,12 @@ useSeoMeta({
   description: page.value?.seo.description || page.value?.description,
   ogDescription: page.value?.seo.description || page.value?.description
 })
+
+useHead({
+  meta: [
+    { name: 'google-site-verification', content: 'HsjiFn3PW3VJEX7sUEAdc4uT5FKk8LThb1IidkjEfcs' }
+  ]
+})
 </script>
 
 <template>

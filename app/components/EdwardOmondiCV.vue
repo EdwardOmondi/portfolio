@@ -1,13 +1,16 @@
 <template>
   <section class="max-w-4xl mx-auto px-6 py-10 text-default font-sans">
     <!-- Header -->
-    <header class="flex flex-col md:flex-row md:items-start md:justify-between border-b-2 border-primary pb-4 mb-6 gap-2">
+    <header
+      class="flex flex-col md:flex-row md:items-start md:justify-between border-b-2 border-primary pb-4 mb-6 gap-2"
+    >
       <div>
         <h1 class="text-3xl font-bold tracking-tight text-highlighted">
           Edward Omondi
         </h1>
         <p class="text-primary font-semibold mt-1">
-          Software Engineer &middot; Full-Stack Developer &middot; Solutions Architect
+          Software Engineer &middot; Full-Stack Developer &middot; Solutions
+          Architect
         </p>
       </div>
       <div class="text-sm text-muted md:text-right leading-relaxed">
@@ -23,7 +26,7 @@
           class="hover:text-primary"
         >edwardomondi.github.io</a><br>
         <a
-          href="https://linkedin.com/in/edwardomondi-6644b7a8"
+          href="https://linkedin.com/in/edward-omondi-otieno"
           target="_blank"
           class="hover:text-primary"
         >LinkedIn</a>
@@ -37,21 +40,27 @@
     </header>
 
     <!-- Profile -->
-    <h2 class="text-xs font-bold uppercase tracking-widest text-primary border-b border-muted pb-1 mb-3">
+    <h2
+      class="text-xs font-bold uppercase tracking-widest text-primary border-b border-muted pb-1 mb-3"
+    >
       Profile
     </h2>
     <p class="text-[15px] leading-relaxed text-default mb-6">
-      Full-Stack Software Engineer and Solutions Architect with 5+ years of experience designing,
-      building, and maintaining production web and mobile applications across the Java/Spring,
-      Vue/Nuxt, and Angular ecosystems. Track record of taking products from prototype to production,
-      co-founding and architecting two live SaaS platforms, and integrating secure authentication
-      (OAuth 2.0 / Keycloak), event-driven architectures with Apache Artemis message queues,
-      PostgreSQL databases, and CI/CD pipelines. Mechatronics engineering background enables
-      end-to-end ownership of hardware-connected IoT systems (Raspberry Pi, RFID, microcontrollers).
+      Full-Stack Software Engineer and Solutions Architect with 5+ years of
+      experience designing, building, and maintaining production web and mobile
+      applications across the Java/Spring, Vue/Nuxt, and Angular ecosystems.
+      Track record of taking products from prototype to production, co-founding
+      and architecting two live SaaS platforms, and integrating secure
+      authentication (OAuth 2.0 / Keycloak), event-driven architectures with
+      Apache Artemis message queues, PostgreSQL databases, and CI/CD pipelines.
+      Mechatronics engineering background enables end-to-end ownership of
+      hardware-connected IoT systems (Raspberry Pi, RFID, microcontrollers).
     </p>
 
     <!-- Skills -->
-    <h2 class="text-xs font-bold uppercase tracking-widest text-primary border-b border-muted pb-1 mb-3">
+    <h2
+      class="text-xs font-bold uppercase tracking-widest text-primary border-b border-muted pb-1 mb-3"
+    >
       Core Skills
     </h2>
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-2 mb-6">
@@ -65,7 +74,9 @@
     </div>
 
     <!-- Experience -->
-    <h2 class="text-xs font-bold uppercase tracking-widest text-primary border-b border-muted pb-1 mb-3">
+    <h2
+      class="text-xs font-bold uppercase tracking-widest text-primary border-b border-muted pb-1 mb-3"
+    >
       Professional Experience
     </h2>
     <div class="space-y-5 mb-6">
@@ -87,7 +98,9 @@
               class="text-primary font-semibold"
             >{{ job.org }}</span>
           </div>
-          <span class="text-xs text-muted whitespace-nowrap">{{ job.dates }}</span>
+          <span class="text-xs text-muted whitespace-nowrap">{{
+            job.dates
+          }}</span>
         </div>
         <ul class="list-disc list-inside text-sm text-default mt-1 space-y-0.5">
           <li
@@ -101,7 +114,9 @@
     </div>
 
     <!-- Projects -->
-    <h2 class="text-xs font-bold uppercase tracking-widest text-primary border-b border-muted pb-1 mb-3">
+    <h2
+      class="text-xs font-bold uppercase tracking-widest text-primary border-b border-muted pb-1 mb-3"
+    >
       Selected Projects
     </h2>
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
@@ -120,7 +135,9 @@
           <span
             v-else
             class="font-bold text-highlighted"
-          >{{ project.name }}</span>
+          >{{
+            project.name
+          }}</span>
           <span class="text-[11px] text-dimmed">{{ project.dates }}</span>
         </div>
         <div class="text-[11px] text-primary font-medium mb-1">
@@ -135,7 +152,9 @@
     <!-- Certs + Education -->
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
       <div>
-        <h2 class="text-xs font-bold uppercase tracking-widest text-primary border-b border-muted pb-1 mb-3">
+        <h2
+          class="text-xs font-bold uppercase tracking-widest text-primary border-b border-muted pb-1 mb-3"
+        >
           Certifications
         </h2>
         <ul class="list-disc list-inside text-sm text-default space-y-1">
@@ -144,7 +163,9 @@
         </ul>
       </div>
       <div>
-        <h2 class="text-xs font-bold uppercase tracking-widest text-primary border-b border-muted pb-1 mb-3">
+        <h2
+          class="text-xs font-bold uppercase tracking-widest text-primary border-b border-muted pb-1 mb-3"
+        >
           Education
         </h2>
         <ul class="list-disc list-inside text-sm text-default space-y-1">
@@ -167,13 +188,25 @@
  */
 
 const skills = [
-  { label: 'Backend', value: 'Java, Spring Boot, Spring MVC, Jakarta EE, FastAPI' },
+  {
+    label: 'Backend',
+    value: 'Java, Spring Boot, Spring MVC, Jakarta EE, FastAPI'
+  },
   { label: 'Frontend', value: 'Vue.js, Nuxt, Angular, Flutter' },
-  { label: 'Mobile', value: 'Kotlin (Jetpack Compose), Swift (SwiftUI), Flutter' },
+  {
+    label: 'Mobile',
+    value: 'Kotlin (Jetpack Compose), Swift (SwiftUI), Flutter'
+  },
   { label: 'Databases', value: 'PostgreSQL, MySQL, Firebase' },
   { label: 'Security', value: 'OAuth 2.0, Keycloak, CEH Certified' },
-  { label: 'Messaging / EDA', value: 'Apache Artemis, JMS, Message Queues, Async Processing' },
-  { label: 'DevOps / Cloud', value: 'Linux, AWS, DigitalOcean, Docker, Kubernetes, Jenkins' },
+  {
+    label: 'Messaging / EDA',
+    value: 'Apache Artemis, JMS, Message Queues, Async Processing'
+  },
+  {
+    label: 'DevOps / Cloud',
+    value: 'Linux, AWS, DigitalOcean, Docker, Kubernetes, Jenkins'
+  },
   { label: 'Tools', value: 'Git, GitHub/GitLab, Figma' },
   { label: 'IoT / Embedded', value: 'Raspberry Pi, Microcontrollers, RFID' }
 ]
