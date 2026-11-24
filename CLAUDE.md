@@ -10,8 +10,8 @@ It is prerendered and deployed to GitHub Pages.
 
 ## Commands
 
-Package manager is **pnpm** (`packageManager` field + CI). `deploy.sh` uses npm — leave it alone
-unless changing deployment.
+Package manager is **pnpm** (`packageManager` field + CI + `deploy.sh`). Build-script approvals live in
+`pnpm-workspace.yaml` (`allowBuilds`).
 
 ```bash
 pnpm dev              # dev server on http://localhost:3000
@@ -68,8 +68,7 @@ and footer links.
 
 **Styling.** Tailwind v4 configured through CSS, not JS: `app/assets/css/main.css` holds the
 `@theme` block, `--ui-container`, and `@source "../../../content/**/*"` so classes written in
-content YAML survive purging. The root `tailwind.config.js` is a leftover from an Angular project
-(`content: ['./src/**/*']`) and is **not** used by this build — don't add theme changes there.
+content YAML survive purging. There is no `tailwind.config.js` — don't add one.
 
 **Static rendering.** `nuxt.config.ts` prerenders `/` with `crawlLinks: true`, so every page must be
 reachable by a crawlable link from the homepage or it won't be in the build output.
