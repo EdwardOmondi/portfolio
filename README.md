@@ -51,7 +51,7 @@ Page copy, projects, and blog posts live in `content/` and are validated against
 ```
 content/
 ├── index.yml           # Home page (hero, about, experience, testimonials, FAQ)
-├── about.yml            # About page
+├── about.md             # About page (frontmatter + Markdown body)
 ├── projects.yml         # Projects page hero/meta
 ├── projects/*.md         # Project case studies (frontmatter + Markdown body)
 ├── blog.yml              # Blog index hero/meta

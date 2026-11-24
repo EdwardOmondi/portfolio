@@ -1,15 +1,17 @@
 <script setup lang="ts">
 const route = useRoute()
+// Static hosts redirect to a trailing slash; content paths and prerendered payload keys have none.
+const path = route.path.replace(/\/+$/, '') || '/'
 
-const { data: project } = await useAsyncData(route.path, () =>
-  queryCollection('projects').path(route.path).first()
+const { data: project } = await useAsyncData(path, () =>
+  queryCollection('projects').path(path).first()
 )
 if (!project.value) {
   throw createError({ statusCode: 404, statusMessage: 'Project not found', fatal: true })
 }
 
-const { data: surround } = await useAsyncData(`${route.path}-surround`, () =>
-  queryCollectionItemSurroundings('projects', route.path, {
+const { data: surround } = await useAsyncData(`${path}-surround`, () =>
+  queryCollectionItemSurroundings('projects', path, {
     fields: ['description']
   }).order('date', 'DESC')
 )

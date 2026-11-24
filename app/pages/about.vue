@@ -45,10 +45,7 @@ useSeoMeta({
         container: 'pt-0!'
       }"
     >
-      <MDC
-        :value="page.content"
-        unwrap="p"
-      />
+      <ContentRenderer :value="page" />
       <div class="flex flex-row justify-center items-center py-10 -space-x-8">
         <PolaroidItem
           v-for="(image, index) in page.images"

@@ -51,7 +51,7 @@ Collections (`content.config.ts`):
 | `projects` | `content/projects/*.md` (page) | `app/pages/projects/index.vue`, `projects/[slug].vue`, `components/landing/Projects.vue` (`featured: true`) |
 | `blog` | `content/blog/*.md` (page) | `app/pages/blog/index.vue`, `blog/[...slug].vue` |
 | `certification` | `content/certification.yml` | `app/pages/certification.vue` |
-| `about` | `content/about.yml` | `app/pages/about.vue` |
+| `about` | `content/about.md` (page) | `app/pages/about.vue` (`ContentRenderer`) |
 
 **Standard page shape.** Every page follows the same pattern: `useAsyncData` +
 `queryCollection(...)`, `throw createError({ statusCode: 404, ..., fatal: true })` when empty, then

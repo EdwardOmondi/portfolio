@@ -4,13 +4,15 @@ import { mapContentNavigation } from '@nuxt/ui/utils/content'
 import { findPageBreadcrumb } from '@nuxt/content/utils'
 
 const route = useRoute()
+// Static hosts redirect to a trailing slash; content paths and prerendered payload keys have none.
+const path = route.path.replace(/\/+$/, '') || '/'
 
-const { data: page } = await useAsyncData(route.path, () =>
-  queryCollection('blog').path(route.path).first()
+const { data: page } = await useAsyncData(path, () =>
+  queryCollection('blog').path(path).first()
 )
 if (!page.value) throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
-const { data: surround } = await useAsyncData(`${route.path}-surround`, () =>
-  queryCollectionItemSurroundings('blog', route.path, {
+const { data: surround } = await useAsyncData(`${path}-surround`, () =>
+  queryCollectionItemSurroundings('blog', path, {
     fields: ['description']
   })
 )
