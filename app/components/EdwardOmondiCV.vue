@@ -283,24 +283,49 @@ const experience = [
 
 const projects = [
   {
-    name: 'Funding Campaign Manager',
-    dates: 'Apr – May 2026',
-    stack: 'Nuxt + Spring Boot',
-    desc: 'Campaign management & donation tracking web app.',
-    link: 'https://churchprojects.rgchuruma.org'
+    name: 'EBMM — the dtic (South Africa)',
+    dates: 'Jan 2026 – Present',
+    stack: 'Nuxt + Jakarta EE + Keycloak · Kotlin/Compose',
+    desc: 'Non-tariff trade barrier reporting & case management: four-portal web app and offline-first Android app (via Technovation).'
   },
   {
-    name: 'Herdwise',
-    dates: 'Apr – May 2025',
-    stack: 'Angular + Firebase',
-    desc: 'Livestock data collection tool for agricultural offtakers.',
-    link: 'https://herdwiseapp.web.app'
+    name: 'Sarit Belong — Sarit Centre',
+    dates: 'May 2026 – Present',
+    stack: 'Nuxt + Jakarta EE + M-Pesa',
+    desc: 'Mall loyalty, e-purse, vouchers, parking and delivery booking across four web portals (via Technovation).'
+  },
+  {
+    name: 'SMSTele — Mobi4Tech',
+    dates: 'Aug 2022 – Present',
+    stack: 'Jakarta EE + Artemis + Nuxt',
+    desc: 'Carrier-grade bulk SMS platform with developer sandbox; led the Keycloak 26 migration (via Technovation).'
+  },
+  {
+    name: 'ZFDA Regulatory Portal',
+    dates: 'Oct 2022 – Present',
+    stack: 'Jakarta EE + JSF/PrimeFaces + Keycloak',
+    desc: 'Licensing and registration system for Zanzibar\'s food & drug regulator (via Technovation).'
+  },
+  {
+    name: 'Kwaru',
+    dates: 'Nov 2026 – Present',
+    stack: 'Spring Boot + Nuxt + Keycloak',
+    desc: 'Stock, POS and finance for hardware & timber businesses — built and shipped solo in under a week.',
+    link: 'https://kwaru.finsoma.com'
+  },
+  {
+    name: 'Ahadi',
+    dates: 'Apr 2026 – Present',
+    stack: 'Spring Boot + Nuxt + M-Pesa',
+    desc: 'Multi-tenant pledge & fundraising platform with M-Pesa collections and SMS outreach.',
+    link: 'https://ahadi.finsoma.com'
   },
   {
     name: 'Digital SMS',
-    dates: 'Jan – Apr 2025',
-    stack: 'Bulk Messaging Platform',
-    desc: 'Bulk SMS platform for scaled outbound messaging in Mexico.'
+    dates: 'Aug 2025 – Jun 2026',
+    stack: 'Spring Boot + Nuxt + Twilio + Stripe',
+    desc: 'Bulk SMS SaaS that turns Excel uploads into tracked campaigns.',
+    link: 'http://digitalsms.investor1properties.com'
   },
   {
     name: 'Kidsquad Points Scanning System',

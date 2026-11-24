@@ -1,0 +1,10 @@
+title: Autosterile (EA) - Medical Devices Website
+description: >-
+  Company website for an ISO 13485-certified medical device manufacturer and distributor in East Africa,
+  with a searchable, filterable product catalogue, partner showcase, QR codes for every product, and a
+  maintenance mode toggled by environment flag.
+image: /images/projects/autosterile.jpg
+url: https://www.autosterileea.biz
+status: live
+tags: ["Nuxt", "Nuxt UI", "Tailwind", "SEO"]
+date: "2026-02-01"

@@ -79,8 +79,11 @@ export default defineContentConfig({
       schema: z.object({
         title: z.string().nonempty(),
         description: z.string().nonempty(),
-        image: z.string().nonempty().editor({ input: 'media' }),
-        url: z.string().nonempty(),
+        image: z.string().nonempty().editor({ input: 'media' }).optional(),
+        url: z.string().nonempty().optional(),
+        client: z.string().optional(),
+        role: z.string().optional(),
+        status: z.enum(['live', 'in-progress']).optional(),
         tags: z.array(z.string()),
         date: z.date()
       })

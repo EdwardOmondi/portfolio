@@ -1,0 +1,12 @@
+title: SMSTele (Ujumbe SMS) - Bulk & Premium SMS Platform
+description: >-
+  Carrier-grade bulk SMS platform delivering to Safaricom, Airtel and Telkom through a queue-driven
+  pipeline of message-driven workers. Customers integrate via a signed push API with API keys and IP
+  whitelisting, test in a developer sandbox, top up via M-Pesa and run Excel uploads, campaigns and
+  scheduled sends. Also ran the migration to Keycloak 26 with custom Java tooling to notify and re-role users.
+image: /images/projects/ujumbe-sms.jpg
+client: Mobi4Tech (via Technovation)
+role: Built the new admin, client and sandbox Nuxt apps, contributed to the backend, and ran the Keycloak migration.
+status: live
+tags: ["Jakarta EE", "WildFly", "Artemis", "PostgreSQL", "Keycloak", "Nuxt", "M-Pesa"]
+date: "2022-08-01"

@@ -1,0 +1,11 @@
+title: ZFDA - Regulatory Licensing Portal & MIS
+description: >-
+  Licensing and registration system for a national food and drug regulator — premises, products,
+  pharmacists, import/export permits, GMP inspections, invoicing and reporting — split into a public
+  applicant portal and an internal management information system. Included a zero-downtime migration of
+  legacy users into Keycloak through a custom user-federation provider.
+client: Zanzibar Food & Drug Authority (via Technovation)
+role: Core contributor to the applicant portal (JSF/PrimeFaces) over several years of development and maintenance.
+status: live
+tags: ["Jakarta EE", "JSF", "PrimeFaces", "PostgreSQL", "Keycloak", "JasperReports"]
+date: "2022-10-01"

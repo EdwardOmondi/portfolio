@@ -1,0 +1,11 @@
+title: Built Art Studios - Portfolio & Lead Generation Site
+description: >-
+  Mobile-first portfolio and lead-generation site for a Nairobi architecture, interiors and construction
+  studio, built to turn social traffic into qualified enquiries. Features a multi-step project
+  questionnaire with photo uploads, branded share cards generated at build time, a build-failing SEO
+  check, and a Keycloak-protected admin console for leads.
+image: /images/projects/built-art-studios.jpg
+url: https://builtartstudios.com
+status: live
+tags: ["Nuxt", "Nuxt Content", "SQLite", "Keycloak", "SEO"]
+date: "2026-11-01"

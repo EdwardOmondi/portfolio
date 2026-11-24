@@ -1,6 +1,11 @@
 title: The Offtaker - A Livestock Market Strategy Simulation
-description: Online game built to train users/farmers on what it takes to be a successfull offtaker and trade livestock. Built with Nuxt.
-image: https://picsum.photos/seed/offtaker/1470/980
+description: >-
+  Online training game that teaches farmers and traders what it takes to run a successful livestock
+  offtaking business in Kenya. Players pick from all 47 counties, each with its own risk profile, then work
+  through capital, recruitment, operations and crisis phases before being scored — with a shared
+  leaderboard and session analytics for facilitators.
 url: https://kpmdgame.com/
-tags: ["Nuxt", "Game", "TypeScript", "UI/UX"]
-date: "2026"
+role: Turned a single-file React prototype into a full-stack Nuxt app and deployed it.
+status: live
+tags: ["Nuxt", "TypeScript", "SQLite", "Pinia", "Game"]
+date: "2026-03-01"

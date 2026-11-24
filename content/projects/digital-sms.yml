@@ -1,6 +1,11 @@
 title: Digital SMS - Bulk Messaging Platform
-description: A bulk SMS platform enabling Quo users in Mexico to scale their message delivery and reach multiple customers simultaneously. Full-stack web application focused on reliability, delivery tracking, and throughput at scale.
-image: https://picsum.photos/seed/digitalsms-project/1470/980
+description: >-
+  Bulk SMS SaaS that turns an uploaded Excel sheet of contacts and messages into a campaign, tracking every
+  message from pending to sent. Built around swappable SMS providers (OpenPhone/Quo, then Twilio) with
+  Stripe subscription billing and Keycloak-managed accounts.
 url: http://digitalsms.investor1properties.com
-tags: ["Full-stack", "SMS", "API Integration", "TypeScript"]
-date: "2025"
+client: Investor1 Properties
+role: Built the Spring Boot backend, Nuxt frontend, Keycloak theme and deployment kit.
+status: live
+tags: ["Spring Boot", "Nuxt", "PostgreSQL", "Keycloak", "Twilio", "Stripe"]
+date: "2025-08-01"

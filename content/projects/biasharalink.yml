@@ -1,0 +1,13 @@
+title: BiasharaLink & The Deal House - B2B Trade Network
+description: >-
+  Pan-African B2B platform where businesses build a trade identity, post offers and needs, find partners
+  and markets, then run deals end to end. Deal rooms feature real-time WebSocket chat, workflow stages,
+  document checklists, KYC and payment milestones, alongside subscriptions, a wallet and booking calendar.
+  The single Nuxt UI talks to two Jakarta EE backends and ships in five languages, including right-to-left
+  Arabic.
+image: /images/projects/biasharalink.jpg
+client: via Technovation
+role: Built the Nuxt web app (TradeConnect UI) end to end against the team’s two backends.
+status: live
+tags: ["Nuxt", "Jakarta EE", "WildFly", "Keycloak", "WebSocket", "Paystack", "i18n"]
+date: "2025-06-01"

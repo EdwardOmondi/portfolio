@@ -1,6 +1,13 @@
-title: Ahadi - Pledge tracker for Financial Campaigns
-description: Nuxt Springboot application built to allow organisations to register pledges for campaigns, and allow them to collect and track via mpesa.
-image: https://picsum.photos/seed/ahadi/1470/980
-url: https://churchprojects.rgchuruma.org
-tags: ["Springboot", "Nuxt", "TypeScript", "UI/UX", "Full-stack"]
-date: "2026"
+title: Ahadi - Pledge & Fundraising Platform
+description: >-
+  Multi-tenant fundraising platform that lets churches and organisations run campaigns, register pledges,
+  collect donations via M-Pesa STK push and reach supporters with SMS outreach. One deployment serves
+  multiple brands, switching identity by domain, with per-organisation payment and SMS credentials,
+  role-based access and a full audit log.
+image: /images/projects/ahadi.jpg
+url: https://ahadi.finsoma.com
+client: Redeemed Gospel Church Churuma
+role: Designed, built and deployed end-to-end — Spring Boot API, Nuxt web app and VPS hosting.
+status: live
+tags: ["Spring Boot", "Nuxt", "PostgreSQL", "M-Pesa", "SMS", "Multi-tenant"]
+date: "2026-04-01"
