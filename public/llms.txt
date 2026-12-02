@@ -9,7 +9,8 @@ Contact: ewomondi@gmail.com · https://github.com/EdwardOmondi · https://linked
 - Backend: Java, Spring Boot, Spring MVC, Jakarta EE, FastAPI
 - Frontend: Vue.js, Nuxt, Angular
 - Mobile: Flutter, Kotlin (Jetpack Compose), Swift (SwiftUI)
-- Databases: PostgreSQL, MySQL, Firebase
+- Databases: PostgreSQL, pgvector, MySQL, Firebase
+- AI / LLM: Claude API, Spring AI, text-to-SQL, RAG, Ollama
 - Security: OAuth 2.0, Keycloak, Certified Ethical Hacker (CEH)
 - Messaging / Event-Driven Architecture: Apache Artemis, JMS
 - DevOps / Cloud: Linux, AWS, DigitalOcean, Docker, Kubernetes, Jenkins, CI/CD
@@ -24,6 +25,7 @@ Contact: ewomondi@gmail.com · https://github.com/EdwardOmondi · https://linked
 
 ## Selected Projects
 
+- PesaLens: White-label AI analytics for mobile-money operators; plain-English questions to role-checked SQL, charts and insights, built in 7 days (Spring Boot, Spring AI, Claude API, Nuxt, PostgreSQL + pgvector) - https://edwardomondi.github.io/projects/pesalens
 - Cardly: Gift card & loyalty SaaS (Nuxt, Spring Boot, Keycloak, Stripe, M-Pesa) - https://cardly.gift
 - Aims: Smart-lock property management with a Raspberry Pi IoT controller (Angular, Spring Boot) - https://aims.homes
 - Kwaru: Stock, POS and finance for hardware & timber businesses (Spring Boot, Nuxt, Keycloak) - https://kwaru.finsoma.com

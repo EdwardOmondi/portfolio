@@ -52,7 +52,8 @@
       Track record of taking products from prototype to production, co-founding
       and architecting two live SaaS platforms, and integrating secure
       authentication (OAuth 2.0 / Keycloak), event-driven architectures with
-      Apache Artemis message queues, PostgreSQL databases, and CI/CD pipelines.
+      Apache Artemis message queues, PostgreSQL databases and CI/CD pipelines,
+      and building LLM features (text-to-SQL, RAG) on the Claude API.
       Mechatronics engineering background enables end-to-end ownership of
       hardware-connected IoT systems (Raspberry Pi, RFID, microcontrollers).
     </p>
@@ -197,7 +198,11 @@ const skills = [
     label: 'Mobile',
     value: 'Kotlin (Jetpack Compose), Swift (SwiftUI), Flutter'
   },
-  { label: 'Databases', value: 'PostgreSQL, MySQL, Firebase' },
+  { label: 'Databases', value: 'PostgreSQL, pgvector, MySQL, Firebase' },
+  {
+    label: 'AI / LLM',
+    value: 'Claude API, Spring AI, Text-to-SQL, RAG, Ollama, AI-assisted delivery (Claude Code)'
+  },
   { label: 'Security', value: 'OAuth 2.0, Keycloak, CEH Certified' },
   {
     label: 'Messaging / EDA',
@@ -282,6 +287,12 @@ const experience = [
 ]
 
 const projects = [
+  {
+    name: 'PesaLens',
+    dates: 'Nov – Dec 2026',
+    stack: 'Spring Boot + Spring AI + Claude + Nuxt + pgvector',
+    desc: 'AI analytics for mobile-money operators: plain-English questions become role-checked SQL, charts and insights; built in 7 days to match a client report figure for figure on 12M transactions.'
+  },
   {
     name: 'EBMM — the dtic (South Africa)',
     dates: 'Jan 2026 – Present',
