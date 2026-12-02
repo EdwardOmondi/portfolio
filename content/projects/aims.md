@@ -10,6 +10,7 @@ role: Co-founder & managing director — built the web platform and the IoT lock
 status: live
 tags: ["Angular", "Spring Boot", "Java", "PostgreSQL", "Raspberry Pi", "Python", "IoT"]
 date: "2022-05-01"
+featured: true
 ---
 
 ## The problem

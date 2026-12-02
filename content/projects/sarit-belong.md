@@ -11,7 +11,6 @@ role: Built the four Nuxt web portals (admin, outlet, customer, security gate) a
 status: live
 tags: ["Nuxt", "Jakarta EE", "WildFly", "Keycloak", "M-Pesa", "Superset"]
 date: "2026-05-01"
-featured: true
 ---
 
 ## The problem

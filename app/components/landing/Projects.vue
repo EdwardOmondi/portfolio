@@ -1,6 +1,6 @@
 <script setup lang="ts">
 const { data: projects } = await useAsyncData('index-featured-projects', () =>
-  queryCollection('projects').where('featured', '=', true).order('date', 'DESC').limit(4).all()
+  queryCollection('projects').where('featured', '=', true).order('date', 'DESC').limit(5).all()
 )
 </script>
 

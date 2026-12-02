@@ -12,7 +12,6 @@ role: Built the Nuxt web platform and the Kotlin / Jetpack Compose Android app (
 status: live
 tags: ["Nuxt", "Jakarta EE", "Keycloak", "Kotlin", "Jetpack Compose", "Android", "i18n"]
 date: "2026-01-01"
-featured: true
 ---
 
 ## The problem

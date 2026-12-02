@@ -12,6 +12,7 @@ role: Designed, built and deployed end-to-end — Spring Boot API, Nuxt web app 
 status: live
 tags: ["Spring Boot", "Nuxt", "PostgreSQL", "M-Pesa", "SMS", "Multi-tenant"]
 date: "2026-04-01"
+featured: true
 ---
 
 ## The problem
